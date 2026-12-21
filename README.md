@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFD1DC,35:E0BBE4,70:A8E6CF,100:FFDAC1&height=220&section=header&text=Rishit%20Jain&fontSize=64&fontColor=5B4B8A&animation=fadeIn&fontAlignY=38&desc=AI%20Developer%20%C2%B7%20RAG%20Pipelines%20%C2%B7%20LLM-Powered%20Applications&descAlignY=58&descSize=18" width="100%" alt="Rishit Jain — AI Developer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFD1DC,35:E0BBE4,70:A8E6CF,100:FFDAC1&height=220&section=header&text=Rishit%20Jain&fontSize=64&fontColor=3D2C5A&animation=fadeIn&fontAlignY=38&desc=AI%20Developer%20%C2%B7%20RAG%20Pipelines%20%C2%B7%20LLM-Powered%20Applications&descAlignY=58&descSize=18" width="100%" alt="Rishit Jain — AI Developer" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=D6336C&center=true&vCenter=true&width=720&lines=Building+RAG+Pipelines+%26+LLM+Applications;Python+%C2%B7+PyTorch+%C2%B7+LangChain+%C2%B7+FAISS;Final-Year+BCA+%2727+%40+LNCT+University;Open+to+Internships+%26+Collaboration" alt="Typing intro" />
