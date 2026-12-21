@@ -1,0 +1,70 @@
+<svg width="1200" height="380" viewBox="0 0 1200 380" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Rishit Jain — AI Developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFD1DC"/>
+      <stop offset="0.35" stop-color="#E0BBE4"/>
+      <stop offset="0.7" stop-color="#A8E6CF"/>
+      <stop offset="1" stop-color="#FFDAC1"/>
+    </linearGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3D2C5A"/>
+      <stop offset="0.55" stop-color="#7B2D8B"/>
+      <stop offset="1" stop-color="#D6336C"/>
+    </linearGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="2" fill="#FFFFFF" opacity="0.35"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="380" rx="28" fill="url(#bg)"/>
+  <rect width="1200" height="380" rx="28" fill="url(#dots)"/>
+
+  <!-- floating pastel blobs -->
+  <circle cx="1050" cy="70" r="90" fill="#FFFFFF" opacity="0.28">
+    <animate attributeName="cy" values="70;95;70" dur="7s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="950" cy="300" r="60" fill="#FF9EBB" opacity="0.35">
+    <animate attributeName="cy" values="300;272;300" dur="6s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="120" cy="320" r="70" fill="#FFFFFF" opacity="0.25">
+    <animate attributeName="cy" values="320;292;320" dur="8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1120" cy="210" r="26" fill="#7ED3A6" opacity="0.55">
+    <animate attributeName="cy" values="210;188;210" dur="5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="80" cy="80" r="20" fill="#D6336C" opacity="0.35">
+    <animate attributeName="cy" values="80;102;80" dur="5.5s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- sparkles -->
+  <g fill="#FFFFFF">
+    <path d="M1010 130 l4 12 12 4 -12 4 -4 12 -4 -12 -12 -4 12 -4 z" opacity="0.9">
+      <animate attributeName="opacity" values="0.9;0.25;0.9" dur="2.6s" repeatCount="indefinite"/>
+    </path>
+    <path d="M180 110 l3 9 9 3 -9 3 -3 9 -3 -9 -9 -3 9 -3 z" opacity="0.8">
+      <animate attributeName="opacity" values="0.25;0.9;0.25" dur="3.1s" repeatCount="indefinite"/>
+    </path>
+    <path d="M900 70 l3 9 9 3 -9 3 -3 9 -3 -9 -9 -3 9 -3 z" opacity="0.8">
+      <animate attributeName="opacity" values="0.8;0.2;0.8" dur="2.2s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <text x="600" y="118" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="600" letter-spacing="6" fill="#5B4B8A">HELLO, I'M</text>
+  <text x="600" y="198" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="92" font-weight="800" fill="url(#name)">Rishit Jain</text>
+  <text x="600" y="246" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="600" fill="#3D2C5A">AI Developer · RAG Pipelines · LLM-Powered Applications</text>
+
+  <!-- pills -->
+  <g font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="700" text-anchor="middle">
+    <rect x="268" y="282" width="150" height="42" rx="21" fill="#FFFFFF" opacity="0.75"/>
+    <text x="343" y="310" fill="#7B2D8B">Python</text>
+    <rect x="434" y="282" width="168" height="42" rx="21" fill="#FFFFFF" opacity="0.75"/>
+    <text x="518" y="310" fill="#0E7A5F">LangChain</text>
+    <rect x="618" y="282" width="118" height="42" rx="21" fill="#FFFFFF" opacity="0.75"/>
+    <text x="677" y="310" fill="#1565C0">FAISS</text>
+    <rect x="752" y="282" width="180" height="42" rx="21" fill="#3D2C5A"/>
+    <circle cx="782" cy="303" r="6" fill="#7ED3A6">
+      <animate attributeName="opacity" values="1;0.3;1" dur="1.6s" repeatCount="indefinite"/>
+    </circle>
+    <text x="856" y="310" fill="#FFFFFF">Open to Work</text>
+  </g>
+</svg>

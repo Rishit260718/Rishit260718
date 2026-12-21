@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFD1DC,35:E0BBE4,70:A8E6CF,100:FFDAC1&height=230&section=header&text=Rishit%20Jain&fontSize=68&fontColor=3D2C5A&animation=fadeIn&fontAlignY=36&desc=AI%20Developer%20%C2%B7%20RAG%20Pipelines%20%C2%B7%20LLM-Powered%20Applications&descAlignY=56&descSize=18" width="100%" alt="Rishit Jain — AI Developer" />
+<img src="assets/hero.svg" width="100%" alt="Rishit Jain — AI Developer" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=D6336C&center=true&vCenter=true&width=760&lines=Building+RAG+Pipelines+%26+LLM+Applications+%F0%9F%A4%96;Python+%C2%B7+PyTorch+%C2%B7+LangChain+%C2%B7+FAISS+%C2%B7+FastAPI;Open-Source+Contributor+%40+awesome-llm-apps+%E2%AD%90;Final-Year+BCA+%2727+%40+LNCT+University+%C2%B7+CGPA+8.08;Open+to+Internships+%26+Collaboration+%F0%9F%9A%80" alt="Typing intro" />
@@ -24,6 +24,11 @@
 <a href="https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1613">
   <img src="https://img.shields.io/badge/Open%20Source-Contributor%20to%20awesome--llm-apps-FFDAC1?style=for-the-badge&logo=github&logoColor=3D2C5A" alt="Open source contributor to awesome-llm-apps" />
 </a>
+
+
+<br/><br/>
+
+[**👋 About**](#-about-me) &nbsp;·&nbsp; [**🛠️ Tech Stack**](#️-tech-stack) &nbsp;·&nbsp; [**🚀 Projects**](#-featured-projects) &nbsp;·&nbsp; [**📊 Stats**](#-github-stats) &nbsp;·&nbsp; [**🤝 Connect**](#-lets-connect)
 
 </div>
 
@@ -108,6 +113,14 @@ I'm a **final-year BCA student at LNCT University (graduating 2027 · CGPA 8.08)
 <br/>
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Rishit260718&hide_border=true&background=FFF8E7&ring=F2A7C3&fire=FF9E7D&currStreakLabel=D6336C&sideLabels=5B4B8A&dates=8E7CC3&currStreakNum=5B4B8A&sideNums=5B4B8A" alt="GitHub streak" />
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rishit260718/Rishit260718/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Rishit260718/Rishit260718/output/github-contribution-grid-snake.svg" />
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Rishit260718/Rishit260718/output/github-contribution-grid-snake.svg" width="100%" />
+</picture>
+
 
 
 </div>
