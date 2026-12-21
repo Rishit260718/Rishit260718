@@ -22,7 +22,7 @@
 <br/><br/>
 
 <a href="https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1613">
-  <img src="https://img.shields.io/badge/Open%20Source-Contributor%20to%20awesome--llm-apps-FFDAC1?style=for-the-badge&logo=github&logoColor=3D2C5A" alt="Open source contributor to awesome-llm-apps" />
+  <img src="https://img.shields.io/badge/Open%20Source-Contributor%20to%20awesome--llm--apps-FFDAC1?style=for-the-badge&logo=github&logoColor=3D2C5A" alt="Open source contributor to awesome-llm-apps" />
 </a>
 
 
