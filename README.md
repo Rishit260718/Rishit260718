@@ -22,7 +22,7 @@
 <br/><br/>
 
 <a href="https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1613">
-  <img src="https://img.shields.io/badge/Open%20Source-Contributor%20to%20awesome--llm-apps%20(150k%E2%AD%90)-FFDAC1?style=for-the-badge&logo=github&logoColor=3D2C5A" alt="Open source contributor to awesome-llm-apps" />
+  <img src="https://img.shields.io/badge/Open%20Source-Contributor%20to%20awesome--llm-apps-FFDAC1?style=for-the-badge&logo=github&logoColor=3D2C5A" alt="Open source contributor to awesome-llm-apps" />
 </a>
 
 </div>
@@ -109,9 +109,6 @@ I'm a **final-year BCA student at LNCT University (graduating 2027 · CGPA 8.08)
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Rishit260718&hide_border=true&background=FFF8E7&ring=F2A7C3&fire=FF9E7D&currStreakLabel=D6336C&sideLabels=5B4B8A&dates=8E7CC3&currStreakNum=5B4B8A&sideNums=5B4B8A" alt="GitHub streak" />
 
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Rishit260718&bg_color=FFF5F7&color=5B4B8A&line=D6336C&point=9575CD&area=true&area_color=F4A6B8&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="Contribution activity graph" />
 
 </div>
 
