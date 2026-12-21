@@ -1,12 +1,11 @@
 <!-- Rishit Jain — GitHub Profile README -->
-<!-- To publish: create a public repository named exactly "Rishit260718" on GitHub and put this file in it as README.md -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFD1DC,35:E0BBE4,70:A8E6CF,100:FFDAC1&height=220&section=header&text=Rishit%20Jain&fontSize=64&fontColor=3D2C5A&animation=fadeIn&fontAlignY=38&desc=AI%20Developer%20%C2%B7%20RAG%20Pipelines%20%C2%B7%20LLM-Powered%20Applications&descAlignY=58&descSize=18" width="100%" alt="Rishit Jain — AI Developer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFD1DC,35:E0BBE4,70:A8E6CF,100:FFDAC1&height=230&section=header&text=Rishit%20Jain&fontSize=68&fontColor=3D2C5A&animation=fadeIn&fontAlignY=36&desc=AI%20Developer%20%C2%B7%20RAG%20Pipelines%20%C2%B7%20LLM-Powered%20Applications&descAlignY=56&descSize=18" width="100%" alt="Rishit Jain — AI Developer" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=D6336C&center=true&vCenter=true&width=720&lines=Building+RAG+Pipelines+%26+LLM+Applications;Python+%C2%B7+PyTorch+%C2%B7+LangChain+%C2%B7+FAISS;Final-Year+BCA+%2727+%40+LNCT+University;Open+to+Internships+%26+Collaboration" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=D6336C&center=true&vCenter=true&width=760&lines=Building+RAG+Pipelines+%26+LLM+Applications+%F0%9F%A4%96;Python+%C2%B7+PyTorch+%C2%B7+LangChain+%C2%B7+FAISS+%C2%B7+FastAPI;Open-Source+Contributor+%40+awesome-llm-apps+%E2%AD%90;Final-Year+BCA+%2727+%40+LNCT+University+%C2%B7+CGPA+8.08;Open+to+Internships+%26+Collaboration+%F0%9F%9A%80" alt="Typing intro" />
 </a>
 
 <br/>
@@ -20,81 +19,26 @@
 <img src="https://img.shields.io/badge/Bhopal%2C%20India-Open%20to%20Work-7ED3A6?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Bhopal, India — Open to Work" />
 <img src="https://komarev.com/ghpvc/?username=Rishit260718&style=for-the-badge&color=B39DDB&label=Profile+Views" alt="Profile views" />
 
+<br/><br/>
+
+<a href="https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1613">
+  <img src="https://img.shields.io/badge/Open%20Source-Contributor%20to%20awesome--llm-apps%20(150k%E2%AD%90)-FFDAC1?style=for-the-badge&logo=github&logoColor=3D2C5A" alt="Open source contributor to awesome-llm-apps" />
+</a>
+
 </div>
 
 ---
 
 ## 👋 About Me
 
-I'm a **final-year BCA student at LNCT University (graduating 2027, CGPA 8.08)** passionate about building **AI-powered applications** and modern full-stack systems.
+I'm a **final-year BCA student at LNCT University (graduating 2027 · CGPA 8.08)** building **AI-powered applications** and modern full-stack systems. My focus is **Generative AI, Retrieval-Augmented Generation (RAG), LLM chatbots, AI agents, and intelligent document processing** — turning complex AI concepts into practical products that solve real-world problems.
 
-My work focuses on **Generative AI, Retrieval-Augmented Generation (RAG), LLM-powered chatbots, AI agents, and intelligent document processing** — turning complex AI concepts into practical products that solve real-world problems.
-
-- 🔭 Currently exploring **Agentic AI, Multi-Agent Systems, Vector Databases, Advanced RAG Architectures, AI Automation & Cloud Deployment**
-- 💼 Interned at **Samatrix Consulting Private Limited**, where I built an AI-powered **RAG Document Assistant**
+- 🔭 Currently exploring **Agentic AI · Multi-Agent Systems · Vector Databases · Advanced RAG · AI Automation · Cloud Deployment**
+- 💼 Interned at **Samatrix Consulting Private Limited** — built an AI-powered **RAG Document Assistant** with FAISS + LLM Q&A
+- 🌟 Contributed a **Multi-PDF RAG Assistant** to [awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) (150k+ ⭐) — [PR #1613](https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1613)
 - 🎯 Goal: become an **AI Engineer** building scalable, production-ready AI products
 - 📩 Open to **internships, freelance projects, and collaboration** in AI & software development
-- ⚡ Fun fact: I would rather ship a working AI prototype than read about one
-
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-**Languages & Core**
-
-<img src="https://skillicons.dev/icons?theme=light&i=python,js,java,c,cpp,html,css,sql" alt="Languages" />
-
-**AI / ML**
-
-<img src="https://skillicons.dev/icons?theme=light&i=pytorch,tensorflow,sklearn" alt="AI ML" />
-<br/>
-<img src="https://img.shields.io/badge/LangChain-A8D8B9?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
-<img src="https://img.shields.io/badge/FAISS-8EC5E8?style=flat-square&logo=meta&logoColor=white" alt="FAISS" />
-<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" />
-<img src="https://img.shields.io/badge/OpenAI%20API-C3B2E8?style=flat-square&logo=openai&logoColor=white" alt="OpenAI API" />
-<img src="https://img.shields.io/badge/ChromaDB-FFB59E?style=flat-square" alt="ChromaDB" />
-<img src="https://img.shields.io/badge/RAG%20Pipelines-F2A7C3?style=flat-square" alt="RAG Pipelines" />
-<img src="https://img.shields.io/badge/Vector%20Search-9AD1E8?style=flat-square" alt="Vector Search" />
-<img src="https://img.shields.io/badge/Prompt%20Engineering-F7C8D8?style=flat-square" alt="Prompt Engineering" />
-
-**Web & Backend**
-
-<img src="https://skillicons.dev/icons?theme=light&i=react,nodejs,express,fastapi,flask,django" alt="Web and backend" />
-
-**Databases, Cloud & Tools**
-
-<img src="https://skillicons.dev/icons?theme=light&i=mongodb,mysql,docker,azure,git,github,vscode,postman,figma" alt="Databases cloud tools" />
-
-</div>
-
----
-
-## 🚀 Featured Work
-
-### 🤖 RAG Document Assistant
-*Internship project · Samatrix Consulting Pvt. Ltd. (Sep–Oct 2026)*
-
-An AI-powered document assistant that answers questions from uploaded documents with context-aware responses.
-
-- 📄 Document processing & text chunking
-- 🧬 Embeddings generation + **FAISS** vector search
-- 💬 **LLM** integration for grounded Q&A
-- 🖥️ Interactive **Gradio** interface for upload & querying
-
-`Python` `LangChain` `FAISS` `LLMs` `Gradio`
-
-### 🧠 Neurochat AI Platform
-*Personal project · May 2026*
-
-An AI platform project built as part of my work on LLM-powered applications and intelligent chat experiences.
-
-- 💬 LLM-powered conversational AI
-- ⚙️ Modern AI application architecture
-- 🔗 More projects on my GitHub below
-
-`AI` `LLMs` `Chatbots` `Full-Stack`
+- ⚡ Fun fact: I'd rather ship a working AI prototype than read about one
 
 <div align="center">
 
@@ -103,6 +47,54 @@ An AI platform project built as part of my work on LLM-powered applications and 
 `RAG-Based AI Assistants` · `PDF & Document Q&A Systems` · `LLM-Powered Chatbots` · `AI Agents & Automation` · `Full-Stack Web Apps` · `REST APIs & Backend Systems`
 
 </div>
+
+---
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+**🧠 AI / ML & Generative AI**
+
+<img src="https://skillicons.dev/icons?theme=light&i=pytorch,tensorflow,sklearn&perline=8" alt="AI ML" />
+<br/>
+<img src="https://img.shields.io/badge/LangChain-A8D8B9?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
+<img src="https://img.shields.io/badge/FAISS-8EC5E8?style=for-the-badge&logo=meta&logoColor=white" alt="FAISS" />
+<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
+<img src="https://img.shields.io/badge/OpenAI%20API-C3B2E8?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI API" />
+<img src="https://img.shields.io/badge/ChromaDB-FFB59E?style=for-the-badge" alt="ChromaDB" />
+<br/>
+<img src="https://img.shields.io/badge/RAG%20Pipelines-F2A7C3?style=flat-square" alt="RAG Pipelines" />
+<img src="https://img.shields.io/badge/Vector%20Search-9AD1E8?style=flat-square" alt="Vector Search" />
+<img src="https://img.shields.io/badge/Text%20Embeddings-B8E0C8?style=flat-square" alt="Text Embeddings" />
+<img src="https://img.shields.io/badge/Prompt%20Engineering-F7C8D8?style=flat-square" alt="Prompt Engineering" />
+<img src="https://img.shields.io/badge/Semantic%20Search-D8C8F0?style=flat-square" alt="Semantic Search" />
+
+**💻 Languages**
+
+<img src="https://skillicons.dev/icons?theme=light&i=python,js,java,c,cpp,html,css,sql&perline=8" alt="Languages" />
+
+**🌐 Web & Backend**
+
+<img src="https://skillicons.dev/icons?theme=light&i=react,nodejs,express,fastapi,flask,django&perline=8" alt="Web and backend" />
+
+**🗄️ Databases, Cloud & Tools**
+
+<img src="https://skillicons.dev/icons?theme=light&i=mongodb,mysql,docker,azure,git,github,vscode,postman,figma&perline=9" alt="Databases cloud tools" />
+
+</div>
+
+---
+
+## 🚀 Featured Projects
+
+| 📚 Multi-PDF RAG Assistant | 🤖 RAG Document Assistant |
+| :--- | :--- |
+| Ask questions across **multiple PDFs at once** with FAISS retrieval, local Hugging Face embeddings, and **page-level citations** like `[file.pdf, p. 3]`. Honest refusals instead of hallucinations, Gradio UI, offline tests. Contributed to **awesome-llm-apps** (150k+ ⭐).<br/><br/>`Python` `LangChain` `FAISS` `Hugging Face` `Gradio`<br/><br/>[🔗 Pull Request #1613](https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1613) | AI-powered document assistant built during my internship at **Samatrix Consulting** (Sep–Oct 2026). Answers questions from uploaded documents with context-aware, grounded responses.<br/><br/>📄 Document processing & chunking · 🧬 Embeddings + **FAISS** search · 💬 **LLM** Q&A · 🖥️ **Gradio** UI<br/><br/>`Python` `FAISS` `Embeddings` `LLMs` `Gradio` |
+
+| 🧠 Neurochat AI Platform | 🌱 Currently Exploring |
+| :--- | :--- |
+| An AI platform for **LLM-powered conversational experiences**, built as part of my work on intelligent chat systems and modern AI application architecture. *(May 2026)*<br/><br/>💬 Conversational AI · ⚙️ Modern AI app architecture · 🔗 Full-stack integration<br/><br/>`AI` `LLMs` `Chatbots` `Full-Stack` | **Agentic & multi-agent AI**, advanced RAG architectures, vector databases, AI automation, and cloud deployment of LLM applications.<br/><br/>🤖 AI agents · 🔎 Hybrid & corrective RAG · ☁️ Cloud deployment<br/><br/>`Agents` `Advanced RAG` `Vector DBs` `Automation` |
 
 ---
 
@@ -117,8 +109,9 @@ An AI platform project built as part of my work on LLM-powered applications and 
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Rishit260718&hide_border=true&background=FFF8E7&ring=F2A7C3&fire=FF9E7D&currStreakLabel=D6336C&sideLabels=5B4B8A&dates=8E7CC3&currStreakNum=5B4B8A&sideNums=5B4B8A" alt="GitHub streak" />
 
-<br/>
+<br/><br/>
 
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Rishit260718&bg_color=FFF5F7&color=5B4B8A&line=D6336C&point=9575CD&area=true&area_color=F4A6B8&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="Contribution activity graph" />
 
 </div>
 
@@ -133,7 +126,7 @@ An AI platform project built as part of my work on LLM-powered applications and 
 
 </div>
 
-Plus 14 LetsUpgrade bootcamps: Python · Git & GitHub · FastAPI CRUD APIs · JavaScript · React · HTML & CSS · SQL · MongoDB · Node.js · Express.js · Data Analytics · Machine Learning · Generative AI · Prompt Engineering
+Plus **14 LetsUpgrade bootcamps**: Python · Git & GitHub · FastAPI CRUD APIs · JavaScript · React · HTML & CSS · SQL · MongoDB · Node.js · Express.js · Data Analytics · Machine Learning · Generative AI · Prompt Engineering
 
 ---
 
@@ -149,11 +142,14 @@ I'm always up for talking about **RAG, LLM applications, AI agents**, or an inte
 <a href="mailto:jainrishit299@gmail.com">
   <img src="https://img.shields.io/badge/Email-Me-F4A6B8?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
+<a href="https://github.com/Rishit260718?tab=repositories">
+  <img src="https://img.shields.io/badge/GitHub-My%20Repositories-B39DDB?style=for-the-badge&logo=github&logoColor=white" alt="GitHub repositories" />
+</a>
 
 <br/><br/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFDAC1,35:A8E6CF,70:E0BBE4,100:FFD1DC&height=120&section=footer" width="100%" alt="Footer" />
 
-*"Building intelligent systems, one pipeline at a time."*
+*"Building intelligent systems, one pipeline at a time."* ✨
 
 </div>
