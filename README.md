@@ -73,10 +73,6 @@ My work focuses on **Generative AI, Retrieval-Augmented Generation (RAG), LLM-po
 
 ## 🚀 Featured Work
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-
 ### 🤖 RAG Document Assistant
 *Internship project · Samatrix Consulting Pvt. Ltd. (Sep–Oct 2026)*
 
@@ -89,9 +85,6 @@ An AI-powered document assistant that answers questions from uploaded documents 
 
 `Python` `LangChain` `FAISS` `LLMs` `Gradio`
 
-    </td>
-    <td width="50%" valign="top">
-
 ### 🧠 Neurochat AI Platform
 *Personal project · May 2026*
 
@@ -102,10 +95,6 @@ An AI platform project built as part of my work on LLM-powered applications and 
 - 🔗 More projects on my GitHub below
 
 `AI` `LLMs` `Chatbots` `Full-Stack`
-
-    </td>
-  </tr>
-</table>
 
 <div align="center">
 
@@ -130,7 +119,6 @@ An AI platform project built as part of my work on LLM-powered applications and 
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Rishit260718&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=38BDF8&line=38BDF8&point=ffffff" width="100%" alt="Contribution activity graph" />
 
 </div>
 
