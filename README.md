@@ -36,7 +36,7 @@
 
 ## 👋 About Me
 
-I'm a **final-year BCA student at LNCT University (graduating 2027 · CGPA 8.08)** building **AI-powered applications** and modern full-stack systems. My focus is **Generative AI, Retrieval-Augmented Generation (RAG), LLM chatbots, AI agents, and intelligent document processing** — turning complex AI concepts into practical products that solve real-world problems.
+I'm a **final-year BCA student at LNCT University (graduating 2027 · CGPA 8.08 · Class 12: 86%)** building **AI-powered applications** and modern full-stack systems. My focus is **Generative AI, Retrieval-Augmented Generation (RAG), LLM chatbots, AI agents, and intelligent document processing** — turning complex AI concepts into practical products that solve real-world problems.
 
 - 🔭 Currently exploring **Agentic AI · Multi-Agent Systems · Vector Databases · Advanced RAG · AI Automation · Cloud Deployment**
 - 💼 Interned at **Samatrix Consulting Private Limited** — built an AI-powered **RAG Document Assistant** with FAISS + LLM Q&A
