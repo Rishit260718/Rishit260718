@@ -21,8 +21,8 @@
 
 <br/><br/>
 
-<a href="https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1613">
-  <img src="https://img.shields.io/badge/Open%20Source-Contributor%20to%20awesome--llm--apps-FFDAC1?style=for-the-badge&logo=github&logoColor=3D2C5A" alt="Open source contributor to awesome-llm-apps" />
+<a href="https://github.com/weaviate/weaviate-python-client/pull/2331">
+  <img src="https://img.shields.io/badge/Open%20Source-Merged%20PRs%20in%20Weaviate%20%26%20advanced--hybrid--rag-FFDAC1?style=for-the-badge&logo=github&logoColor=3D2C5A" alt="Merged open source PRs in Weaviate Python client and advanced-hybrid-rag" />
 </a>
 
 
@@ -40,7 +40,7 @@ I'm a **final-year BCA student at LNCT University (graduating 2027 · CGPA 8.08 
 
 - 🔭 Currently exploring **Agentic AI · Multi-Agent Systems · Vector Databases · Advanced RAG · AI Automation · Cloud Deployment**
 - 💼 Interned at **Samatrix Consulting Private Limited** — built an AI-powered **RAG Document Assistant** with FAISS + LLM Q&A
-- 🌟 Open-source PRs **in review**: **Multi-PDF RAG Assistant** to [awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) — [PR #1613](https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1613) · production checklist to [llama-agents](https://github.com/run-llama/llama-agents) — [PR #982](https://github.com/run-llama/llama-agents/pull/982) · tenant fix to [Weaviate Python client](https://github.com/weaviate/weaviate-python-client) — [PR #2331](https://github.com/weaviate/weaviate-python-client/pull/2331) (CLA agreed)
+- 🌟 Open source: **merged** tenant fix to [Weaviate Python client](https://github.com/weaviate/weaviate-python-client) — [PR #2331](https://github.com/weaviate/weaviate-python-client/pull/2331) ✅ · **merged** `--corpus` validation to [advanced-hybrid-rag](https://github.com/ShashankS1011/advanced-hybrid-rag) — [PR #170](https://github.com/ShashankS1011/advanced-hybrid-rag/pull/170) ✅ · **in review**: **Multi-PDF RAG Assistant** to [awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) — [PR #1613](https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1613) · production checklist to [llama-agents](https://github.com/run-llama/llama-agents) — [PR #982](https://github.com/run-llama/llama-agents/pull/982)
 - 🎯 Goal: become an **AI Engineer** building scalable, production-ready AI products
 - 📩 Open to **internships, freelance projects, and collaboration** in AI & software development
 - ⚡ Fun fact: I'd rather ship a working AI prototype than read about one
@@ -105,11 +105,15 @@ I'm a **final-year BCA student at LNCT University (graduating 2027 · CGPA 8.08 
 
 ## 🌱 Open Source
 
-PRs submitted and **in review** (not merged yet):
+**Merged ✅**
+
+- 🗄️ [weaviate-python-client #2331](https://github.com/weaviate/weaviate-python-client/pull/2331) — hid `activityStatus` from the `Tenant` / `TenantCreate` / `TenantUpdate` constructor signatures while keeping it accepted with a `DeprecationWarning` for backwards compatibility; attribute access and serialised payload preserved, with tests
+- 🔎 [advanced-hybrid-rag #170](https://github.com/ShashankS1011/advanced-hybrid-rag/pull/170) — added a `--corpus` flag to benchmark a single public corpus, with clear validation listing valid corpora on an unknown name, plus tests
+
+**In review**
 
 - 🧠 [awesome-llm-apps #1613](https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1613) — Multi-PDF RAG Assistant with FAISS + page-level citations
 - 🦙 [llama-agents #982](https://github.com/run-llama/llama-agents/pull/982) — "Waiting on the outside world" production checklist for LlamaAgents CD docs
-- 🗄️ [weaviate-python-client #2331](https://github.com/weaviate/weaviate-python-client/pull/2331) — reject `activityStatus` during tenant initialisation, with tests (CLA agreed)
 
 ---
 
