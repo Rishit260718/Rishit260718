@@ -5,7 +5,7 @@
 <img src="assets/hero.svg" width="100%" alt="Rishit Jain — AI Developer" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=D6336C&center=true&vCenter=true&width=760&lines=Building+RAG+Pipelines+%26+LLM+Applications+%F0%9F%A4%96;Python+%C2%B7+PyTorch+%C2%B7+LangChain+%C2%B7+FAISS+%C2%B7+FastAPI;Open-Source+Contributor+%40+awesome-llm-apps+%E2%AD%90;Final-Year+BCA+%2727+%40+LNCT+University+%C2%B7+CGPA+8.08;Open+to+Internships+%26+Collaboration+%F0%9F%9A%80" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=D6336C&center=true&vCenter=true&width=760&lines=Building+RAG+Pipelines+%26+LLM+Applications+%F0%9F%A4%96;Python+%C2%B7+PyTorch+%C2%B7+LangChain+%C2%B7+FAISS+%C2%B7+FastAPI;Open-Source+Contributor+%C2%B7+Merged+PRs+in+Weaviate+%E2%AD%90;Final-Year+BCA+%2727+%40+LNCT+University+%C2%B7+CGPA+8.08;Open+to+Internships+%26+Collaboration+%F0%9F%9A%80" alt="Typing intro" />
 </a>
 
 <br/>
@@ -40,7 +40,7 @@ I'm a **final-year BCA student at LNCT University (graduating 2027 · CGPA 8.08 
 
 - 🔭 Currently exploring **Agentic AI · Multi-Agent Systems · Vector Databases · Advanced RAG · AI Automation · Cloud Deployment**
 - 💼 Interned at **Samatrix Consulting Private Limited** — built an AI-powered **RAG Document Assistant** with FAISS + LLM Q&A
-- 🌟 Open source: **merged** tenant fix to [Weaviate Python client](https://github.com/weaviate/weaviate-python-client) — [PR #2331](https://github.com/weaviate/weaviate-python-client/pull/2331) ✅ · **merged** `--corpus` validation to [advanced-hybrid-rag](https://github.com/ShashankS1011/advanced-hybrid-rag) — [PR #170](https://github.com/ShashankS1011/advanced-hybrid-rag/pull/170) ✅ · **in review**: **Multi-PDF RAG Assistant** to [awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) — [PR #1613](https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1613) · production checklist to [llama-agents](https://github.com/run-llama/llama-agents) — [PR #982](https://github.com/run-llama/llama-agents/pull/982)
+- 🌟 Open source: **merged** tenant fix to [Weaviate Python client](https://github.com/weaviate/weaviate-python-client) — [PR #2331](https://github.com/weaviate/weaviate-python-client/pull/2331) ✅ · **merged** `--corpus` validation to [advanced-hybrid-rag](https://github.com/ShashankS1011/advanced-hybrid-rag) — [PR #170](https://github.com/ShashankS1011/advanced-hybrid-rag/pull/170) ✅ · **in review**: production checklist to [llama-agents](https://github.com/run-llama/llama-agents) — [PR #982](https://github.com/run-llama/llama-agents/pull/982)
 - 🎯 Goal: become an **AI Engineer** building scalable, production-ready AI products
 - 📩 Open to **internships, freelance projects, and collaboration** in AI & software development
 - ⚡ Fun fact: I'd rather ship a working AI prototype than read about one
@@ -95,7 +95,7 @@ I'm a **final-year BCA student at LNCT University (graduating 2027 · CGPA 8.08 
 
 | 📚 Multi-PDF RAG Assistant | 🤖 RAG Document Assistant |
 | :--- | :--- |
-| Ask questions across **multiple PDFs at once** with FAISS retrieval, local Hugging Face embeddings, and **page-level citations** like `[file.pdf, p. 3]`. Honest refusals instead of hallucinations, Gradio UI, offline tests. Submitted to **awesome-llm-apps** (150k+ ⭐) — **in review**.<br/><br/>`Python` `LangChain` `FAISS` `Hugging Face` `Gradio`<br/><br/>[🔗 Pull Request #1613](https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1613) | AI-powered document assistant built during my internship at **Samatrix Consulting** (Sep–Oct 2026). Answers questions from uploaded documents with context-aware, grounded responses.<br/><br/>📄 Document processing & chunking · 🧬 Embeddings + **FAISS** search · 💬 **LLM** Q&A · 🖥️ **Gradio** UI<br/><br/>`Python` `FAISS` `Embeddings` `LLMs` `Gradio` |
+| Ask questions across **multiple PDFs at once** with FAISS retrieval, local Hugging Face embeddings, and **page-level citations** like `[file.pdf, p. 3]`. Honest refusals instead of hallucinations, Gradio UI, offline tests.<br/><br/>`Python` `LangChain` `FAISS` `Hugging Face` `Gradio` | AI-powered document assistant built during my internship at **Samatrix Consulting** (Sep–Oct 2026). Answers questions from uploaded documents with context-aware, grounded responses.<br/><br/>📄 Document processing & chunking · 🧬 Embeddings + **FAISS** search · 💬 **LLM** Q&A · 🖥️ **Gradio** UI<br/><br/>`Python` `FAISS` `Embeddings` `LLMs` `Gradio` |
 
 | 🧠 Neurochat AI Platform | 📏 RAG Evaluation Dashboard |
 | :--- | :--- |
@@ -112,7 +112,6 @@ I'm a **final-year BCA student at LNCT University (graduating 2027 · CGPA 8.08 
 
 **In review**
 
-- 🧠 [awesome-llm-apps #1613](https://github.com/Shubhamsaboo/awesome-llm-apps/pull/1613) — Multi-PDF RAG Assistant with FAISS + page-level citations
 - 🦙 [llama-agents #982](https://github.com/run-llama/llama-agents/pull/982) — "Waiting on the outside world" production checklist for LlamaAgents CD docs
 
 ---
