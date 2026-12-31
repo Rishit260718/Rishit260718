@@ -41,6 +41,7 @@ I'm a **final-year BCA student at LNCT University (graduating 2027 · CGPA 8.08 
 - 🔭 Currently exploring **Agentic AI · Multi-Agent Systems · Vector Databases · Advanced RAG · AI Automation · Cloud Deployment**
 - 💼 Interned at **Samatrix Consulting Private Limited** — built an AI-powered **RAG Document Assistant** with FAISS + LLM Q&A
 - 🌟 Open source: **merged** tenant fix to [Weaviate Python client](https://github.com/weaviate/weaviate-python-client) — [PR #2331](https://github.com/weaviate/weaviate-python-client/pull/2331) ✅ · **merged** `--corpus` validation to [advanced-hybrid-rag](https://github.com/ShashankS1011/advanced-hybrid-rag) — [PR #170](https://github.com/ShashankS1011/advanced-hybrid-rag/pull/170) ✅ · **in review**: production checklist to [llama-agents](https://github.com/run-llama/llama-agents) — [PR #982](https://github.com/run-llama/llama-agents/pull/982)
+- 🎓 Completed **Harvard CS50's Introduction to Artificial Intelligence with Python** — all **12/12 projects** passing · [View certificate](https://cs50.harvard.edu/certificates/bde656ac-6283-45df-93c7-37f8118b1b42)
 - 🎯 Goal: become an **AI Engineer** building scalable, production-ready AI products
 - 📩 Open to **internships, freelance projects, and collaboration** in AI & software development
 - ⚡ Fun fact: I'd rather ship a working AI prototype than read about one
@@ -144,10 +145,15 @@ I'm a **final-year BCA student at LNCT University (graduating 2027 · CGPA 8.08 
 
 <div align="center">
 
+<a href="https://cs50.harvard.edu/certificates/bde656ac-6283-45df-93c7-37f8118b1b42">
+  <img src="https://img.shields.io/badge/CS50%20AI%20Certificate-Harvard%20University-F4A6B8?style=for-the-badge&logoColor=white" alt="CS50 AI Certificate — Harvard University" />
+</a>
 <img src="https://img.shields.io/badge/Microsoft%20Azure%20Fundamentals-Microsoft-A8C8EC?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Microsoft Azure Fundamentals" />
 <img src="https://img.shields.io/badge/Google%20Data%20Analytics-Google-F9D976?style=for-the-badge&logo=google&logoColor=white" alt="Google Data Analytics" />
 
 </div>
+
+🎓 **CS50's Introduction to Artificial Intelligence with Python** — Harvard University / CS50 (Dec 2026), **12/12 projects** · [View certificate](https://cs50.harvard.edu/certificates/bde656ac-6283-45df-93c7-37f8118b1b42)
 
 Plus **14 LetsUpgrade bootcamps**: Python · Git & GitHub · FastAPI CRUD APIs · JavaScript · React · HTML & CSS · SQL · MongoDB · Node.js · Express.js · Data Analytics · Machine Learning · Generative AI · Prompt Engineering
 
